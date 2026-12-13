@@ -3,7 +3,7 @@
 
 package:
   name: r-tsmodel
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f8bbf75216fcf204d87873eab43f8a44ae27e140e5b83446d13ce867ed5f2ded
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
